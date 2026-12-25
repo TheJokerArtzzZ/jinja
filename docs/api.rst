@@ -636,6 +636,16 @@ Exceptions
 
 .. autoexception:: jinja2.TemplateAssertionError
 
+.. autoexception:: jinja2.FilterArgumentError
+
+    .. attribute:: message
+
+        The error message describing the argument problem.
+
+    .. attribute:: name
+
+        The name of the filter that raised the error.
+
 
 .. _writing-filters:
 
